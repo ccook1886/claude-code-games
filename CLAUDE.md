@@ -51,10 +51,21 @@ The script is organized into clearly labeled sections in this order:
 
 ## Git Workflow
 
-Commit every meaningful change with a descriptive message and push to keep GitHub in sync:
+**After every meaningful unit of work, commit and push immediately.** This is required — not optional. The goal is that no progress is ever lost and the GitHub repo always reflects the current state of the project.
+
+What counts as a commit point:
+- A new feature or mechanic is working
+- A bug is fixed
+- A file is created or deleted
+- Any change the user would want to be able to revert to
 
 ```
 git add <files>
-git commit -m "short description of what changed and why"
+git commit -m "concise description of what changed and why"
 git push
 ```
+
+Commit message rules:
+- Present tense, imperative ("Add enemy health bars", not "Added" or "Adding")
+- First line ≤ 72 characters
+- Describe the *why* when it isn't obvious from the what
